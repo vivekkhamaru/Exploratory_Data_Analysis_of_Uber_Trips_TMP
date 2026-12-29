@@ -32,7 +32,7 @@ Congestion, peak-hour and location findings therefore show the method only. The 
 ## Repository Contents
 | File | Description |
 |---|---|
-| `Exploratory_Data_Analysis_of_Uber_Trips.ipynb` | Analysis notebook |
+| `Uber_Trips_EDA.ipynb` | Analysis notebook |
 | `uber_trips_dataset_50k.csv` | Original dataset |
 | `README.md` | Project guide |
 
