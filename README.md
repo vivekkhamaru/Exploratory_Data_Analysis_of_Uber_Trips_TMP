@@ -32,9 +32,11 @@ Congestion, peak-hour and location findings therefore show the method only. The 
 ## Repository Contents
 | File | Description |
 |---|---|
+| `Exploratory_Data_Analysis_of_Uber_Trips.pptx` | Project PPT |
+| `README.md` | Project guide |
 | `Uber_Trips_EDA.ipynb` | Analysis notebook |
 | `uber_trips_dataset_50k.csv` | Original dataset |
-| `README.md` | Project guide |
+
 
 ## How to Run
 1. Open the notebook in Google Colab or Jupyter.
